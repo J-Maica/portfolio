@@ -8,6 +8,7 @@ import BMI from "../assets/projects/bmi.webp";
 import Template from "../assets/projects/template1.webp";
 import WatchShop from "../assets/projects/watchShop.webp";
 import TodoList from "../assets/projects/todo.webp";
+import Gallery1 from "../assets/projects/gallery.png";
 
 const placeholder = (text) =>
   `https://placehold.co/600x400/1F1F1F/DCFFC2?text=${encodeURIComponent(
@@ -16,6 +17,19 @@ const placeholder = (text) =>
 
 function Projects() {
   const projects = [
+    {
+      name: "Gallery",
+      image:
+        Gallery1 ||
+        placeholder("Gallery 1"),
+      preview: "https://j-maica.github.io/gallery/",
+      sourceCode:
+        "https://github.com/J-Maica/gallery",
+      technologies:
+        "JavaScript, Jquery, HTML, CSS, Fancybox",
+      description:
+        "A simple, responsive image gallery built with HTML, CSS, jQuery, and Fancybox.",
+    },
     {
       name: "Mapa-Emiliano",
       image:
